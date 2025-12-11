@@ -1,0 +1,354 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Книги & Фильмы — лучшие рекомендации</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Шапка -->
+    <header class="header">
+        <div class="logo">Книги & Фильмы</div>
+        <nav class="nav">
+            <a href="#books" class="nav-link">Книги</a>
+            <a href="#movies" class="nav-link">Фильмы</a>
+            <a href="#reviews" class="nav-link">Рецензии</a>
+            <a href="#about" class="nav-link">О проекте</a>
+        </nav>
+        <!-- Поле поиска -->
+        <input type="text" id="search-input" placeholder="Поиск по названию...">
+    </header>
+
+    <!-- Баннер -->
+    <section class="banner">
+        <h1>Откройте мир великих историй</h1>
+        <p>Лучшие рекомендации книг и фильмов для вашего досуга</p>
+        <button class="btn" onclick="scrollToSection('books')">Начать просмотр</button>
+    </section>
+
+    <!-- Раздел: Книги -->
+    <section id="books" class="section">
+        <h2>Топ‑10 любимых книг</h2>
+        <div class="books-container cards" id="books-list">
+            <!-- Книга 1 -->
+            <div class="card book">
+                <div class="card-content">
+                    <h3 class="title">«Три мушкетёра»</h3>
+                    <p class="author">Александр Дюма</p>
+                    <p class="description">
+                        Приключения молодого гасконца д’Артаньяна и его друзей‑мушкетёров — Атоса, Портоса и Арамиса.
+                        Захватывающий роман о дружбе, любви, интригах при французском дворе и противостоянии кардиналу Ришелье.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Книга 2 -->
+            <div class="card book">
+                <div class="card-content">
+                    <h3 class="title">«Робинзон Крузо»</h3>
+                    <p class="author">Даниэль Дефо</p>
+                    <p class="description">
+                        История моряка, оказавшегося на необитаемом острове после кораблекрушения.
+                        Повествование о выживании, труде и духовном преображении человека в условиях полной изоляции.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Книга 3 -->
+            <div class="card book">
+                <div class="card-content">
+                    <h3 class="title">«Лунный камень»</h3>
+                    <p class="author">Уилки Коллинз</p>
+                    <p class="description">
+                        Первый детективный роман в английской литературе.
+                        Сюжет вращается вокруг таинственного исчезновения драгоценного индийского алмаза — Лунного камня.
+                        Расследование ведёт проницательный сыщик Кафф.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Книга 4 -->
+            <div class="card book">
+                <div class="card-content">
+                    <h3 class="title">«Дама с собачкой» и другие рассказы</h3>
+                    <p class="author">А. П. Чехов</p>
+                    <p class="description">
+                        Сборник тонких психологических рассказов, в том числе «Дама с собачкой».
+                        История о случайной встрече и неожиданной любви, которая меняет жизнь героев.
+                        Чехов мастерски раскрывает внутренний мир персонажей и противоречия повседневности.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Книга 5 -->
+            <div class="card book">
+                <div class="card-content">
+                    <h3 class="title">«Тёмные аллеи»</h3>
+                    <p class="author">И. А. Бунин</p>
+                    <p class="description">
+                        Цикл рассказов о любви во всех её проявлениях — от страстной и всепоглощающей до горькой и трагической.
+                        Бунин исследует природу человеческих чувств, их силу и хрупкость, оставляя читателя с ощущением невысказанного.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Книга 6 -->
+            <div class="card book">
+                <div class="card-content">
+                    <h3 class="title">«Тихий Дон»</h3>
+                    <p class="author">М. А. Шолохов</p>
+                    <p class="description">
+                        Эпопея о судьбе донского казачества в переломную эпоху — Первая мировая война, революция, Гражданская война.
+                        Через историю семьи Мелеховых автор показывает трагедию народа, расколотого историческими событиями.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Книга 7 -->
+            <div class="card book">
+                <div class="card-content">
+                    <h3 class="title">«Записки о Шерлоке Холмсе»</h3>
+                    <p class="author">Конан Дойль</p>
+                    <p class="description">
+                        Сборник детективных рассказов о гениальном сыщике Шерлоке Холмсе и его верном друге докторе Ватсоне.
+                        Каждый рассказ — это головоломка, которую Холмс решает с помощью логики, наблюдательности и знаний.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Книга 8 -->
+            <div class="card book">
+                <div class="card-content">
+                    <h3 class="title">«Три минуты молчания»</h3>
+                    <p class="author">Георгий Владимов</p>
+                    <p class="description">
+                        Роман о жизни моряков на рыболовном траулере.
+                        Автор показывает тяжёлый труд, суровые условия и сложные взаимоотношения людей в замкнутом пространстве.
+                        Книга о мужестве, человечности и цене выживания.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Книга 9 -->
+            <div class="card book">
+                <div class="card-content">
+                    <h3 class="title">«Дети Арбата»</h3>
+                    <p class="author">Анатолий Рыбаков</p>
+                    <p class="description">
+                        Исторический роман о судьбах молодых людей в Москве 1930‑х годов.
+                        На фоне репрессий и политических потрясений автор исследует, как эпоха ломает и формирует личности.
+                        История о дружбе, любви и выборе в нелёгкое время.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Книга 10 -->
+            <div class="card book">
+                <div class="card-content">
+                    <h3 class="title">«Убить пересмешника»</h3>
+                    <p class="author">Харпер Ли</p>
+                    <p class="description">
+                        Роман о расовой несправедливости и моральных ценностях в американском Юге 1930‑х годов.
+                        Рассказ ведётся от лица маленькой девочки, наблюдающей за борьбой её отца — адвоката, защищающего чернокожего мужчину.
+                        Книга о сострадании, справедливости и взрослении.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+<!-- Остальные разделы (Фильмы, Рецензии, О проекте) остаются без изменений -->
+
+<script src="script.js"></script>
+</body>
+</html>
+<!-- Боевик -->
+<h3>Боевик</h3>
+<div class="movies-container cards">
+<div class="card movie">
+<img src=https://avatars.mds.yandex.net/i?id=2cc6f02ae49db9aeb3db5379270a91c262bdd247-3322855-images-thumbs&n=13>
+<div class="card-content">
+<h3 class="title">Терминатор</h3>
+<p class="year">1984</p>
+<p class="description">Культовый научно‑фантастический боевик о противостоянии человека и робота‑убийцы из будущего.</p>
+</div>
+</div>
+<div class="card movie">
+<img src="https://avatars.mds.yandex.net/i?id=ba66bff765fdcaabd3ff0a35c703e771aed4c767-12935586-images-thumbs&n=13" alt="Крепкий орешек">
+<div class="card-content">
+<h3 class="title">Крепкий орешек</h3>
+<p class="year">1988</p>
+<p class="description">Полицейский Джон Макклейн противостоит террористам в захваченном небоскрёбе.</p>
+</div>
+</div>
+</div>
+<!-- Драма -->
+<h3>Драма</h3>
+<div class="movies-container cards">
+<div class="card movie">
+<img src="https://avatars.mds.yandex.net/i?id=cb23056f2a6a38a1c767e62a1807143f49961dcd-12661375-images-thumbs&n=13" alt="Побег из Шоушенка">
+<div class="card-content">
+<h3 class="title">Побег из Шоушенка</h3>
+<p class="year">1994</p>
+<p class="director">Режиссёр: Фрэнк Дарабонт</p>
+<p class="description">История надежды и дружбы в тюремных стенах.</p>
+</div>
+</div>
+<div class="card movie">
+<img src="https://avatars.mds.yandex.net/i?id=590c64e2702fd75a785fac08a694876103bc5652-5229425-images-thumbs&n=13" alt="Форрест Гамп">
+<div class="card-content">
+<h3 class="title">Форрест Гамп</h3>
+<p class="year">1997</p>
+<p class="director">Режиссёр: Роберт Земекис</p>
+<p class="description">Жизнь простого человека на фоне исторических событий.</p>
+</div>
+</div>
+</div>
+<!-- Комедия -->
+<h3>Комедия</h3>
+<div class="movies-container cards">
+<div class="card movie">
+<img src="https://th.bing.com/th/id/OIP.6ZFg8NEKu9AJqHhFWZfCAQHaKe?w=117&h=180&c=7&r=0&o=7&cb=ucfimg2&dpr=1.3&pid=1.7&rm=3&ucfimg=1" alt="Один дома">
+<div class="card-content">
+<h3 class="title">Один дома</h3>
+<p class="year">1990</p>
+<p class="description">Мальчик защищает свой дом от грабителей, устроив им хитроумные ловушки.</p>
+</div>
+</div>
+<div class="card movie">
+<img src="https://th.bing.com/th/id/OIP.DLNUZ3DEsV6LSsxHqZh29gHaLH?w=204&h=306&c=7&r=0&o=7&cb=ucfimg2&dpr=1.3&pid=1.7&rm=3&ucfimg=1" alt="Мальчишник в Вегасе">
+<div class="card-content">
+<h3 class="title">Мальчишник в Вегасе</h3>
+<p class="year">2009</p>
+<p class="description">Друзья пытаются вспомнить, что произошло на вечеринке, и найти пропавшего жениха.</p>
+</div>
+</div>
+</div>
+<!-- Мелодрама -->
+<h3>Мелодрама</h3>
+<div class="movies-container cards">
+<div class="card movie">
+<img src="https://th.bing.com/th/id/OIP.BW6SUi8huP4BHdKU3XRDpgHaEK?w=267&h=180&c=7&r=0&o=7&cb=ucfimg2&dpr=1.3&pid=1.7&rm=3&ucfimg=1" alt="Дневник памяти">
+<div class="card-content">
+<h3 class="title">Дневник памяти</h3>
+<p class="year">2004</p>
+<p class="description">Трогательная история любви, пронесённой через годы и испытания.</p>
+</div>
+</div>
+<div class="card movie">
+<img src="https://th.bing.com/th/id/OIP.SXni3BAR4vX0FdN5d4myiwHaEK?w=289&h=180&c=7&r=0&o=7&cb=ucfimg2&dpr=1.3&pid=1.7&rm=3&ucfimg=1" alt="Спеши любить">
+<div class="card-content">
+<h3 class="title">Спеши любить</h3>
+<p class="year">2002</p>
+<p class="description">История о любви, которая меняет жизнь двух подростков.</p>
+</div>
+</div>
+</div>
+<!-- Ужасы -->
+<h3>Ужасы</h3>
+<div class="movies-container cards">
+<div class="card movie">
+<img src="https://th.bing.com/th/id/OIP.2IfYJ0wOj6t-5C3_SzKXcwHaEK?w=278&h=180&c=7&r=0&o=7&cb=ucfimg2&dpr=1.3&pid=1.7&rm=3&ucfimg=1" alt="Сияние">
+<div class="card-content">
+<h3 class="title">Сияние</h3>
+<p class="year">1980</p>
+<p class="director">Режиссёр: Стэнли Кубрик</p>
+<p class="description">Семья сталкивается с призраками в изолированном отеле.</p>
+</div>
+</div>
+<div class="card movie">
+<img src="https://th.bing.com/th/id/OIP.xMf184jzCFVgFMJ1muZr9wHaE8?w=266&h=180&c=7&r=0&o=7&cb=ucfimg2&dpr=1.3&pid=1.7&rm=3&ucfimg=1" alt="Оно">
+<div class="card-content">
+<h3 class="title">Оно</h3>
+<p class="year">2017</p>
+<p class="description">Группа детей противостоит зловещему существу, принимающему облик клоуна.</p>
+</div>
+</div>
+</div>
+<!-- Подвал -->
+<footer class="footer">
+<p>&copy; 2025 Книги & Фильмы. Все права защищены.</p>
+<p class="author">Автор проекта: Панцулая Темур Геннадьевич</p>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
+<!-- Раздел: Фильмы -->
+<section id="movies" class="section">
+    <h2>Лучшие фильмы</h2>
+    <div class="movie-list">
+        <h3>Топ-3 фильма месяца</h3>
+        <ul>
+            <li>
+                <img src="https://avatars.mds.yandex.net/i?id=2cc6f02ae49db9aeb3db5379270a91c262bdd247-3322855-images-thumbs&n=13" alt="Терминатор">
+                <h4>Терминатор (1984)</h4>
+                <p>Культовый научно-фантастический боевик о противостоянии человека и робота-убийцы из будущего.</p>
+            </li>
+            <li>
+                <img src="https://avatars.mds.yandex.net/i?id=cb23056f2a6a38a1c767e62a1807143f49961dcd-12661375-images-thumbs&n=13" alt="Побег из Шоушенка">
+                <h4>Побег из Шоушенка (1994)</h4>
+                <p>История надежды и дружбы в тюремных стенах.</p>
+            </li>
+            <li>
+                <img src="https://th.bing.com/th/id/OIP.6ZFg8NEKu9AJqHhFWZfCAQHaKe?w=117&h=180&c=7&r=0&o=7&cb=ucfimg2&dpr=1.3&pid=1.7&rm=3&ucfimg=1" alt="Один дома">
+                <h4>Один дома (1990)</h4>
+                <p>Мальчик защищает свой дом от грабителей, устроив им хитроумные ловушки.</p>
+            </li>
+        </ul>
+    </div>
+</section>
+
+<!-- Раздел: Рецензии -->
+<section id="reviews" class="section">
+    <h2>Рецензии на произведения</h2>
+    <div class="reviews-container">
+        <article>
+            <h3>Рецензия на «Три мушкетёра»</h3>
+            <p>Классический роман Александра Дюма покоряет читателя захватывающим сюжетом и яркими персонажами. История о дружбе, чести и преданности остаётся актуальной и сегодня.</p>
+        </article>
+        
+        <article>
+            <h3>Рецензия на «Побег из Шоушенка»</h>
+            <p>Фильм Фрэнка Дарабонта — это не просто история о побеге из тюрьмы, а глубокое исследование человеческой природы, силы духа и веры в лучшее.</p>
+        </article>
+        
+        <article>
+            <h3>Рецензия на «Тихий Дон»</h3>
+            <p>Шолоховский эпос — это масштабное исследование судьбы народа в переломную эпоху, где личные драмы переплетаются с историческими событиями.</p>
+        </article>
+    </div>
+</section>
+
+<!-- Раздел: О проекте -->
+<section id="about" class="section">
+    <h2>О проекте</h2>
+    <div class="about-content">
+        <p>Добро пожаловать на портал «Книги & Фильмы» — ваш надёжный проводник в мире литературы и кинематографа!</p>
+        
+        <h3>О нас</h3>
+        <p>Мы создаём пространство, где каждый найдёт что-то по душе: будь то классический роман или современный блокбастер.</p>
+        
+        <h3>Наша миссия</h3>
+        <p>Помогать читателям и зрителям открывать для себя новые произведения, делиться впечатлениями и находить единомышленников.</p>
+        
+        <h3>Команда</h3>
+        <p>Проект создан командой энтузиастов под руководством Панцулая Темура Геннадьевича.</p>
+        
+        <h3>Контакты</h3>
+        <p>Связаться с нами можно по электронной почте или через форму обратной связи на сайте.</p>
+    </div>
+</section>
+
+
+<!-- Раздел: Рецензии -->
+<section id="reviews" class="section">
+    <h2>Рецензии на произведения</h2>
+    <!-- Здесь будет контент раздела рецензий -->
+</section>
+
+<!-- Раздел: О проекте -->
+<section id="about" class="section">
+    <h2>О проекте</h2>
+    <!-- Здесь будет контент раздела о проекте -->
+</section>
